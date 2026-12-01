@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallop! — 3D Horse Game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b1c2c; }
+  #c { display: block; width: 100vw; height: 100vh; }
+  .hud {
+    position: fixed; top: 12px; left: 14px; z-index: 10;
+    font-family: "Courier New", monospace; font-weight: bold; font-size: 18px;
+    color: #fff; text-shadow: 2px 2px 0 #000; pointer-events: none; user-select: none;
+  }
+  #msg {
+    position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10;
+    font-family: "Courier New", monospace; font-weight: bold; font-size: 30px; line-height: 1.5;
+    color: #fff; text-shadow: 3px 3px 0 #000; text-align: center; white-space: pre-line;
+    pointer-events: none; user-select: none;
+  }
+  #help {
+    position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 10;
+    font-family: "Courier New", monospace; font-size: 14px; color: #e8f4ff;
+    text-shadow: 1px 1px 0 #000; pointer-events: none; user-select: none; white-space: nowrap;
+  }
+  #flash {
+    position: fixed; inset: 0; z-index: 5; background: #f00; opacity: 0; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="flash"></div>
+<div class="hud" id="hud"></div>
+<div id="msg"></div>
+<div id="help">&#8592; &#8594; / A D steer &nbsp;&bull;&nbsp; SPACE jump &nbsp;&bull;&nbsp; P pause &nbsp;&bull;&nbsp; M mute &nbsp;&bull;&nbsp; R restart</div>
+<script src="js/game.js"></script>
+</body>
+</html>
